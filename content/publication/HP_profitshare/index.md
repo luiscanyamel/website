@@ -5,11 +5,11 @@ authors:
   - admin
 
 
-date: "2026-08-30T00:00:00Z"
+date: "2026-12-14T00:00:00Z"
 doi: ""
 
 # Schedule page publish date (NOT publication's date).
-publishDate: "2026-08-30T00:00:00Z"
+publishDate: "2026-12-14T00:00:00Z"
 
 # Publication type.
 # Accepts a single type but formatted as a YAML list (for Hugo requirements).
@@ -41,7 +41,7 @@ url_code: ''
 url_dataset: ''
 url_poster: ''
 url_project: ''
-url_slides: 'uploads/MAPS_slides.pdf'
+url_slides: ''
 url_source: ''
 url_video: ''
 
